@@ -1,0 +1,9 @@
+export { Hero } from './hero';
+export { Features } from './features';
+export { UserPersonas } from './user-personas';
+export { SuccessMetrics } from './success-metrics';
+export { Testimonials } from './testimonials';
+export { FAQ } from './faq';
+export { About } from './about';
+export { Blog } from './blog';
+export { Contact } from './contact';
